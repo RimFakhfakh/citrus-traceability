@@ -1,0 +1,56 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EnvironmentalMetric",
+  "description": "Schema for environmental metrics collected along the supply chain",
+  "type": "object",
+  "properties": {
+    "metric_id": {
+      "type": "string",
+      "description": "Unique identifier of the metric record"
+    },
+    "batch_id": {
+      "type": "string",
+      "description": "Associated batch identifier"
+    },
+    "sensor_id": {
+      "type": "string",
+      "description": "Identifier of the sensor or data source"
+    },
+    "metric_type": {
+      "type": "string",
+      "enum": ["water", "energy", "co2"],
+      "description": "Type of environmental metric"
+    },
+    "value": {
+      "type": "number",
+      "description": "Measured or calculated value"
+    },
+    "unit": {
+      "type": "string",
+      "description": "Measurement unit (e.g., L, kWh, kgCO2e)"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Timestamp of data acquisition"
+    },
+    "supply_chain_stage": {
+      "type": "string",
+      "enum": ["cultivation", "storage", "transport", "distribution"],
+      "description": "Supply chain stage where data were collected"
+    },
+    "data_source": {
+      "type": "string",
+      "description": "Origin of data (IoT sensor, telematics, manual input)"
+    }
+  },
+  "required": [
+    "batch_id",
+    "sensor_id",
+    "metric_type",
+    "value",
+    "unit",
+    "timestamp",
+    "supply_chain_stage"
+  ]
+}

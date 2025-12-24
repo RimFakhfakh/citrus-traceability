@@ -1,0 +1,20 @@
+{
+  "batch_id": "CITRUS-BATCH-001",
+  "crop_type": "Orange",
+  "variety": "Valencia",
+  "farm_id": "FARM-TN-023",
+  "location": {
+    "country": "Tunisia",
+    "region": "Cap Bon"
+  },
+  "harvest_date": "2025-03-14",
+  "certifications": [
+    "GlobalG.A.P.",
+    "Organic"
+  ],
+  "blockchain": {
+    "network": "Permissioned Ethereum",
+    "contract_address": "0x8f3A2d9bE9f3E45c8d21AAb91234567890abcd",
+    "batch_registration_tx": "0xabc123ef4567890"
+  }
+}

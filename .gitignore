@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.venv/
+venv/
+pip-wheel-metadata/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and runtime data
+logs/
+*.log
+edge_logs/
+anonymized_logs/*.raw
+
+# Data (except samples)
+datasets/raw/
+datasets/private/
+*.db
+*.sqlite
+
+# Blockchain
+node_modules/
+build/
+artifacts/
+cache/
+*.key
+*.pem
+*.crt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# PDFs (except documentation)
+*.pdf
+!docs/architecture/system_architecture.pdf

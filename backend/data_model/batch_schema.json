@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CitrusBatch",
+  "description": "Schema describing a traceable citrus product batch",
+  "type": "object",
+  "properties": {
+    "batch_id": {
+      "type": "string",
+      "description": "Unique identifier of the citrus batch"
+    },
+    "farm_id": {
+      "type": "string",
+      "description": "Identifier of the producing farm"
+    },
+    "crop_type": {
+      "type": "string",
+      "description": "Type of citrus (e.g., orange, lemon, mandarin)"
+    },
+    "harvest_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Harvest date of the batch"
+    },
+    "plot_id": {
+      "type": "string",
+      "description": "Identifier of the agricultural plot"
+    },
+    "certifications": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Optional sustainability or quality certifications"
+    },
+    "qr_code_reference": {
+      "type": "string",
+      "description": "QR code linking the physical batch to digital records"
+    }
+  },
+  "required": [
+    "batch_id",
+    "farm_id",
+    "crop_type",
+    "harvest_date",
+    "plot_id",
+    "qr_code_reference"
+  ]
+}

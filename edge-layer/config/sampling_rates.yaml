@@ -1,0 +1,45 @@
+# sampling_rates.yaml
+# Sampling and aggregation configuration for edge data acquisition
+
+sampling:
+  temperature:
+    interval_seconds: 300        # every 5 minutes
+    aggregation: average
+    edge_preprocessing: true
+
+  humidity:
+    interval_seconds: 300
+    aggregation: average
+    edge_preprocessing: true
+
+  soil_moisture:
+    interval_seconds: 600        # every 10 minutes
+    aggregation: average
+    edge_preprocessing: true
+
+  energy_consumption:
+    interval_seconds: 900        # every 15 minutes
+    aggregation: sum
+    edge_preprocessing: true
+
+  water_consumption:
+    interval_seconds: 900
+    aggregation: sum
+    edge_preprocessing: true
+
+  co2_estimation:
+    interval_seconds: 3600       # hourly estimation
+    aggregation: derived
+    edge_preprocessing: true
+
+edge_buffering:
+  enabled: true
+  buffer_size: 1000              # number of records before transmission
+  flush_policy: time_based
+  flush_interval_seconds: 1800   # every 30 minutes
+
+transmission:
+  protocol: MQTT
+  qos_level: 1
+  retry_on_failure: true
+  max_retries: 3

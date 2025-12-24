@@ -1,0 +1,53 @@
+# sensors.yaml
+# Definition of environmental sensors deployed at the edge layer
+
+sensors:
+  - id: temp_01
+    type: temperature
+    unit: "°C"
+    location: field
+    description: "Ambient air temperature sensor deployed in the citrus orchard"
+    accuracy: "±0.5°C"
+    range: "-20 to 60"
+    protocol: "MQTT"
+
+  - id: humidity_01
+    type: humidity
+    unit: "%"
+    location: field
+    description: "Relative humidity sensor for microclimate monitoring"
+    accuracy: "±3%"
+    range: "0 to 100"
+    protocol: "MQTT"
+
+  - id: soil_moisture_01
+    type: soil_moisture
+    unit: "%"
+    location: soil
+    description: "Soil moisture sensor used to estimate irrigation needs"
+    accuracy: "±2%"
+    range: "0 to 100"
+    protocol: "MQTT"
+
+  - id: energy_meter_01
+    type: energy_consumption
+    unit: "kWh"
+    location: irrigation_system
+    description: "Electric energy meter for irrigation pumps"
+    accuracy: "±1%"
+    protocol: "Modbus"
+
+  - id: water_flow_01
+    type: water_consumption
+    unit: "m3"
+    location: irrigation_system
+    description: "Water flow sensor measuring irrigation water usage"
+    accuracy: "±1.5%"
+    protocol: "Modbus"
+
+  - id: co2_proxy_01
+    type: co2_estimation
+    unit: "kgCO2e"
+    location: field
+    description: "Derived CO2 emissions estimated from energy consumption data"
+    source: "calculated"
